@@ -1,0 +1,137 @@
+.navbar-expand-lg .navbar-collapse {
+  /* flex-direction: row-reverse !important; */
+}
+.navbar-collapse {
+  flex-grow: 0;
+}
+.home {
+  /* height: 100vh; */
+  background-size: cover;
+  background-position: 50%;
+  background-image:
+    linear-gradient(to right, #4d179acc, #59168bcc),
+    url("../assets/images/hero-bg-img.png");
+  padding-top: 150px;
+}
+header h1 {
+  font-size: 65px;
+}
+.form-container {
+  width: 60%;
+  margin: auto;
+}
+.form-select {
+  background-image: none;
+}
+.form-control:hover {
+}
+.main-color-bg {
+  background-color: rgb(152, 16, 250);
+}
+.t-main-color {
+  color: rgb(152, 16, 250);
+}
+.main-light-bg {
+  background-color: oklch(94.3% 0.029 294.588);
+}
+.btn.main-light-bg:hover {
+  background-color: rgb(221, 214, 255);
+  color: rgb(152, 16, 250);
+}
+.btn.main-color-bg:hover {
+  background-color: oklch(54.1% 0.281 293.009);
+}
+
+#form-margin {
+  margin-block: 40px;
+}
+.width-30 {
+  width: 30px;
+}
+.mix-head {
+  background-image: gradient-via oklch(55.8% 0.288 302.321);
+  color: transparent;
+  background-clip: text;
+  font-size: 50px;
+}
+.rent-pic {
+  /* width: 550px; */
+}
+.carousel-indicators [data-bs-target] {
+  text-indent: 0;
+  gap: 10px;
+  align-content: center;
+}
+.botton-contaner {
+  /* gap: 100px; */
+  /* padding-bottom: 20px; */
+}
+
+.botton-hover:hover {
+  color: rgb(152, 16, 250);
+  border-bottom: 2px solid rgb(152, 16, 250);
+  background-color: rgb(184, 176, 227);
+}
+.properties {
+  background-color: rgb(249, 250, 251);
+  padding-inline: 60px;
+}
+.card-hover {
+  overflow: hidden;
+  transform: all 1s;
+}
+.card-hover:hover img {
+  /* overflow: hidden; */
+  transform: scale(1.05);
+}
+#cars-item {
+  margin-left: 150px;
+}
+.carousel-image {
+  width: 50px;
+}
+/* #idec-styl{
+ width: 15px;
+ height: 15px;
+ 
+ 
+} */
+.test {
+  padding-block: 70px;
+}
+.carousel.slide {
+  margin-block: 30px;
+}
+.faq {
+  background-color: aliceblue;
+  padding-block: 70px;
+}
+.accordion {
+  width: 75%;
+  margin-left: 50%;
+  transform: translate(-50%);
+}
+.gridient-h {
+  font-weight: 800;
+  font-size: 50px;
+  /* color: transparent; */
+
+  background: -webkit-linear-gradient(
+    oklch(55.8% 0.288 302.321),
+    oklch(76.9% 0.188 70.08)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.info-1 {
+  background-color: oklch(96.7% 0.003 264.542);
+}
+.navbar-brand {
+  font-size: 25px;
+}
+.icon-bg {
+  background-color: rgb(163, 129, 201);
+}
+.in-bg {
+  background-color: oklch(98.5% 0.002 247.839);
+}
